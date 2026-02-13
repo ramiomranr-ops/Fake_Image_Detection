@@ -1,0 +1,42 @@
+{
+  "image": "00009.jpg",
+  "image_path": "Data/real\\00009.jpg",
+  "analysis_time": "2026-01-16 09:06:47",
+  "individual_results": [
+    {
+      "model": "JPEG",
+      "decision": "REAL",
+      "fake_prob": 0.0008506183512508869,
+      "real_prob": 0.9991493816487491,
+      "confidence": 0.9991493816487491
+    },
+    {
+      "model": "EfficientNet",
+      "decision": "REAL",
+      "fake_prob": 0.05203523486852646,
+      "real_prob": 0.9479647278785706,
+      "confidence": 0.9479647278785706
+    },
+    {
+      "model": "XGBoost-Noise",
+      "decision": "REAL",
+      "fake_prob": 0.007158490432007238,
+      "real_prob": 0.9928415095679928,
+      "confidence": 0.9928415095679928
+    }
+  ],
+  "ensemble": {
+    "fake_probability": 0.025145270200176165,
+    "real_probability": 0.9748547130360175,
+    "decision": "REAL",
+    "confidence": 0.9748547130360175
+  },
+  "voting": {
+    "fake_votes": 0,
+    "real_votes": 3,
+    "total_models": 3,
+    "majority_decision": "REAL"
+  },
+  "final_decision": "REAL",
+  "final_confidence": 0.9748547130360175
+}

@@ -1,0 +1,28 @@
+============================================================
+FOLDER TESTING SUMMARY REPORT
+============================================================
+
+Folder tested: Data/fake
+Total images: 7500
+Real predictions: 802 (10.7%)
+Fake predictions: 6698 (89.3%)
+Errors: 0
+
+Model used: Cooperative Model (Epoch 2)
+Model accuracy: 99.73333333333333%
+DCT coefficients used: 16
+XGBoost noise model: Yes
+
+============================================================
+TOP 10 HIGHEST CONFIDENCE PREDICTIONS:
+============================================================
+ 1. 079_biggan_00097.png                     REAL   Conf: 71.5% (Real: 71.5%, Fake: 28.5%)
+ 2. GXAEHF92SK.jpg                           REAL   Conf: 68.0% (Real: 68.0%, Fake: 32.0%)
+ 3. G8VRJBJU1Z.jpg                           REAL   Conf: 65.4% (Real: 65.4%, Fake: 34.6%)
+ 4. 68E2R7CYHV.jpg                           REAL   Conf: 64.9% (Real: 64.9%, Fake: 35.1%)
+ 5. ITPKF0HKFH.jpg                           REAL   Conf: 64.6% (Real: 64.6%, Fake: 35.4%)
+ 6. 845_biggan_00097.png                     REAL   Conf: 64.4% (Real: 64.4%, Fake: 35.6%)
+ 7. 838_biggan_00097.png                     REAL   Conf: 63.6% (Real: 63.6%, Fake: 36.4%)
+ 8. G0MPSDFNJ3.jpg                           REAL   Conf: 62.9% (Real: 62.9%, Fake: 37.1%)
+ 9. GAZCG8E6MO.jpg                           REAL   Conf: 62.7% (Real: 62.7%, Fake: 37.3%)
+10. VOYVMMW4G8.jpg                           REAL   Conf: 62.4% (Real: 62.4%, Fake: 37.6%)

@@ -1,0 +1,42 @@
+{
+  "image": "00TN6MYLOE.jpg",
+  "image_path": "Data/fake\\00TN6MYLOE.jpg",
+  "analysis_time": "2026-01-16 09:04:44",
+  "individual_results": [
+    {
+      "model": "JPEG",
+      "decision": "REAL",
+      "fake_prob": 0.2703686058521271,
+      "real_prob": 0.7296313941478729,
+      "confidence": 0.7296313941478729
+    },
+    {
+      "model": "EfficientNet",
+      "decision": "FAKE",
+      "fake_prob": 0.9739883542060852,
+      "real_prob": 0.026011645793914795,
+      "confidence": 0.9739883542060852
+    },
+    {
+      "model": "XGBoost-Noise",
+      "decision": "REAL",
+      "fake_prob": 0.0045402313662692905,
+      "real_prob": 0.9954597686337308,
+      "confidence": 0.9954597686337308
+    }
+  ],
+  "ensemble": {
+    "fake_probability": 0.5338318177142367,
+    "real_probability": 0.4661681822857633,
+    "decision": "FAKE",
+    "confidence": 0.5338318177142367
+  },
+  "voting": {
+    "fake_votes": 1,
+    "real_votes": 2,
+    "total_models": 3,
+    "majority_decision": "REAL"
+  },
+  "final_decision": "REAL",
+  "final_confidence": 0.5338318177142367
+}

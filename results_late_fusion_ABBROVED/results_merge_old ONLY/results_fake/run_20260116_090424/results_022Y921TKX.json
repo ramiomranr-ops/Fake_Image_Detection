@@ -1,0 +1,42 @@
+{
+  "image": "022Y921TKX.jpg",
+  "image_path": "Data/fake\\022Y921TKX.jpg",
+  "analysis_time": "2026-01-16 09:05:03",
+  "individual_results": [
+    {
+      "model": "JPEG",
+      "decision": "FAKE",
+      "fake_prob": 0.9819179773330688,
+      "real_prob": 0.018082022666931152,
+      "confidence": 0.9819179773330688
+    },
+    {
+      "model": "EfficientNet",
+      "decision": "FAKE",
+      "fake_prob": 0.9616032242774963,
+      "real_prob": 0.03839680179953575,
+      "confidence": 0.9616032242774963
+    },
+    {
+      "model": "XGBoost-Noise",
+      "decision": "REAL",
+      "fake_prob": 0.012316727752191945,
+      "real_prob": 0.987683272247808,
+      "confidence": 0.987683272247808
+    }
+  ],
+  "ensemble": {
+    "fake_probability": 0.7788560885418858,
+    "real_probability": 0.22114392319277862,
+    "decision": "FAKE",
+    "confidence": 0.7788560885418858
+  },
+  "voting": {
+    "fake_votes": 2,
+    "real_votes": 1,
+    "total_models": 3,
+    "majority_decision": "FAKE"
+  },
+  "final_decision": "FAKE",
+  "final_confidence": 0.7788560885418858
+}

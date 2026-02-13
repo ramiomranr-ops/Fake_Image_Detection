@@ -1,0 +1,42 @@
+{
+  "image": "01HUIAWIOM.jpg",
+  "image_path": "Data/fake\\01HUIAWIOM.jpg",
+  "analysis_time": "2026-01-16 09:04:55",
+  "individual_results": [
+    {
+      "model": "JPEG",
+      "decision": "FAKE",
+      "fake_prob": 0.9994847774505615,
+      "real_prob": 0.0005152225494384766,
+      "confidence": 0.9994847774505615
+    },
+    {
+      "model": "EfficientNet",
+      "decision": "FAKE",
+      "fake_prob": 0.9508377313613892,
+      "real_prob": 0.04916222766041756,
+      "confidence": 0.9508377313613892
+    },
+    {
+      "model": "XGBoost-Noise",
+      "decision": "REAL",
+      "fake_prob": 0.007757739210128784,
+      "real_prob": 0.9922422607898712,
+      "confidence": 0.9922422607898712
+    }
+  ],
+  "ensemble": {
+    "fake_probability": 0.7792481990623473,
+    "real_probability": 0.2207517824974656,
+    "decision": "FAKE",
+    "confidence": 0.7792481990623473
+  },
+  "voting": {
+    "fake_votes": 2,
+    "real_votes": 1,
+    "total_models": 3,
+    "majority_decision": "FAKE"
+  },
+  "final_decision": "FAKE",
+  "final_confidence": 0.7792481990623473
+}

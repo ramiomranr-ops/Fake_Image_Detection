@@ -1,0 +1,42 @@
+{
+  "image": "009X14ED19.jpg",
+  "image_path": "Data/fake\\009X14ED19.jpg",
+  "analysis_time": "2026-01-16 09:04:38",
+  "individual_results": [
+    {
+      "model": "JPEG",
+      "decision": "FAKE",
+      "fake_prob": 0.9938188195228577,
+      "real_prob": 0.006181180477142334,
+      "confidence": 0.9938188195228577
+    },
+    {
+      "model": "EfficientNet",
+      "decision": "FAKE",
+      "fake_prob": 0.9422827363014221,
+      "real_prob": 0.05771728605031967,
+      "confidence": 0.9422827363014221
+    },
+    {
+      "model": "XGBoost-Noise",
+      "decision": "REAL",
+      "fake_prob": 0.007937496742187067,
+      "real_prob": 0.992062503257813,
+      "confidence": 0.992062503257813
+    }
+  ],
+  "ensemble": {
+    "fake_probability": 0.7734513175170775,
+    "real_probability": 0.22654869254120627,
+    "decision": "FAKE",
+    "confidence": 0.7734513175170775
+  },
+  "voting": {
+    "fake_votes": 2,
+    "real_votes": 1,
+    "total_models": 3,
+    "majority_decision": "FAKE"
+  },
+  "final_decision": "FAKE",
+  "final_confidence": 0.7734513175170775
+}

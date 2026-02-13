@@ -1,0 +1,42 @@
+{
+  "image": "019MPFQ50W.jpg",
+  "image_path": "Data/fake\\019MPFQ50W.jpg",
+  "analysis_time": "2026-01-16 09:04:52",
+  "individual_results": [
+    {
+      "model": "JPEG",
+      "decision": "FAKE",
+      "fake_prob": 0.9978415966033936,
+      "real_prob": 0.0021584033966064453,
+      "confidence": 0.9978415966033936
+    },
+    {
+      "model": "EfficientNet",
+      "decision": "FAKE",
+      "fake_prob": 0.946029782295227,
+      "real_prob": 0.053970176726579666,
+      "confidence": 0.946029782295227
+    },
+    {
+      "model": "XGBoost-Noise",
+      "decision": "REAL",
+      "fake_prob": 0.00839270114484243,
+      "real_prob": 0.9916072988551575,
+      "confidence": 0.9916072988551575
+    }
+  ],
+  "ensemble": {
+    "fake_probability": 0.7766365010730084,
+    "real_probability": 0.22336348048680463,
+    "decision": "FAKE",
+    "confidence": 0.7766365010730084
+  },
+  "voting": {
+    "fake_votes": 2,
+    "real_votes": 1,
+    "total_models": 3,
+    "majority_decision": "FAKE"
+  },
+  "final_decision": "FAKE",
+  "final_confidence": 0.7766365010730084
+}

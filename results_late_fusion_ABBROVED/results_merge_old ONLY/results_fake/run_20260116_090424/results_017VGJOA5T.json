@@ -1,0 +1,42 @@
+{
+  "image": "017VGJOA5T.jpg",
+  "image_path": "Data/fake\\017VGJOA5T.jpg",
+  "analysis_time": "2026-01-16 09:04:48",
+  "individual_results": [
+    {
+      "model": "JPEG",
+      "decision": "FAKE",
+      "fake_prob": 0.9998677968978882,
+      "real_prob": 0.0001322031021118164,
+      "confidence": 0.9998677968978882
+    },
+    {
+      "model": "EfficientNet",
+      "decision": "FAKE",
+      "fake_prob": 0.7667843699455261,
+      "real_prob": 0.2332156002521515,
+      "confidence": 0.7667843699455261
+    },
+    {
+      "model": "XGBoost-Noise",
+      "decision": "REAL",
+      "fake_prob": 0.010052136724442244,
+      "real_prob": 0.9899478632755577,
+      "confidence": 0.9899478632755577
+    }
+  ],
+  "ensemble": {
+    "fake_probability": 0.697017122734636,
+    "real_probability": 0.30298286385431883,
+    "decision": "FAKE",
+    "confidence": 0.697017122734636
+  },
+  "voting": {
+    "fake_votes": 2,
+    "real_votes": 1,
+    "total_models": 3,
+    "majority_decision": "FAKE"
+  },
+  "final_decision": "FAKE",
+  "final_confidence": 0.697017122734636
+}

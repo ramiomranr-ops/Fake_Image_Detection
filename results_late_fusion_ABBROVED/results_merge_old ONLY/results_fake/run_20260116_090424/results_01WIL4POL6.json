@@ -1,0 +1,42 @@
+{
+  "image": "01WIL4POL6.jpg",
+  "image_path": "Data/fake\\01WIL4POL6.jpg",
+  "analysis_time": "2026-01-16 09:04:59",
+  "individual_results": [
+    {
+      "model": "JPEG",
+      "decision": "FAKE",
+      "fake_prob": 0.999589741230011,
+      "real_prob": 0.00041025876998901367,
+      "confidence": 0.999589741230011
+    },
+    {
+      "model": "EfficientNet",
+      "decision": "FAKE",
+      "fake_prob": 0.9615594148635864,
+      "real_prob": 0.03844054043292999,
+      "confidence": 0.9615594148635864
+    },
+    {
+      "model": "XGBoost-Noise",
+      "decision": "REAL",
+      "fake_prob": 0.013541079895524308,
+      "real_prob": 0.9864589201044757,
+      "confidence": 0.9864589201044757
+    }
+  ],
+  "ensemble": {
+    "fake_probability": 0.7852663620982226,
+    "real_probability": 0.2147336177852098,
+    "decision": "FAKE",
+    "confidence": 0.7852663620982226
+  },
+  "voting": {
+    "fake_votes": 2,
+    "real_votes": 1,
+    "total_models": 3,
+    "majority_decision": "FAKE"
+  },
+  "final_decision": "FAKE",
+  "final_confidence": 0.7852663620982226
+}

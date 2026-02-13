@@ -1,0 +1,28 @@
+============================================================
+FOLDER TESTING SUMMARY REPORT
+============================================================
+
+Folder tested: test/Different/real
+Total images: 1081
+Real predictions: 611 (56.5%)
+Fake predictions: 470 (43.5%)
+Errors: 0
+
+Model used: Cooperative Model (Epoch 2)
+Model accuracy: 99.73333333333333%
+DCT coefficients used: 16
+XGBoost noise model: Yes
+
+============================================================
+TOP 10 HIGHEST CONFIDENCE PREDICTIONS:
+============================================================
+ 1. real_00496.jpg                           FAKE   Conf: 58.5% (Real: 41.5%, Fake: 58.5%)
+ 2. real_00361.jpg                           FAKE   Conf: 58.5% (Real: 41.5%, Fake: 58.5%)
+ 3. real_00019.jpg                           FAKE   Conf: 58.2% (Real: 41.8%, Fake: 58.2%)
+ 4. real_00148.jpg                           FAKE   Conf: 58.2% (Real: 41.8%, Fake: 58.2%)
+ 5. real_00817.jpg                           FAKE   Conf: 58.2% (Real: 41.8%, Fake: 58.2%)
+ 6. real_00945.jpg                           FAKE   Conf: 58.0% (Real: 42.0%, Fake: 58.0%)
+ 7. real_00520.jpg                           FAKE   Conf: 57.8% (Real: 42.2%, Fake: 57.8%)
+ 8. real_00002.jpg                           FAKE   Conf: 57.5% (Real: 42.5%, Fake: 57.5%)
+ 9. real_00497.jpg                           FAKE   Conf: 57.5% (Real: 42.5%, Fake: 57.5%)
+10. real_00351.jpg                           FAKE   Conf: 57.2% (Real: 42.8%, Fake: 57.2%)

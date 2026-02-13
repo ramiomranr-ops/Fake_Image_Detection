@@ -1,0 +1,42 @@
+{
+  "image": "024SZKKV3S.jpg",
+  "image_path": "Data/fake\\024SZKKV3S.jpg",
+  "analysis_time": "2026-01-16 09:05:06",
+  "individual_results": [
+    {
+      "model": "JPEG",
+      "decision": "FAKE",
+      "fake_prob": 0.9999922513961792,
+      "real_prob": 7.748603820800781e-06,
+      "confidence": 0.9999922513961792
+    },
+    {
+      "model": "EfficientNet",
+      "decision": "FAKE",
+      "fake_prob": 0.9647783637046814,
+      "real_prob": 0.0352216511964798,
+      "confidence": 0.9647783637046814
+    },
+    {
+      "model": "XGBoost-Noise",
+      "decision": "REAL",
+      "fake_prob": 0.007369959575263783,
+      "real_prob": 0.9926300404247362,
+      "confidence": 0.9926300404247362
+    }
+  ],
+  "ensemble": {
+    "fake_probability": 0.785621543570822,
+    "real_probability": 0.21437846313470044,
+    "decision": "FAKE",
+    "confidence": 0.785621543570822
+  },
+  "voting": {
+    "fake_votes": 2,
+    "real_votes": 1,
+    "total_models": 3,
+    "majority_decision": "FAKE"
+  },
+  "final_decision": "FAKE",
+  "final_confidence": 0.785621543570822
+}
